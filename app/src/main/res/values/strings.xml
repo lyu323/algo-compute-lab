@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">算法算力</string>
+    <string name="tab_bench">算力跑分</string>
+    <string name="tab_monitor">状态监控</string>
+    <string name="tab_visual">算法可视化</string>
+</resources>
